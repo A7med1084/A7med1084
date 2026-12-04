@@ -29,8 +29,7 @@
 
 ## GitHub Stats
 
-![Ahmed's GitHub stats](https://github-readme-stats.vercel.app/api?username=A7med1084&show_icons=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=A7med1084&layout=compact)
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=A7med1084)
 
 ## Get in Touch
 
