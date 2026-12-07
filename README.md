@@ -2,7 +2,7 @@
 
 **Front-End Developer** based in Egypt. I build fast, responsive websites with clean HTML, CSS and JavaScript, and I'm currently expanding into React and Tailwind CSS.
 
-- My portfolio: [ahmedanwar.site](https://ahmedanwar.site)
+- My portfolio: [ahmedanwar.com](https://ahmedanwar.com)
 - I build free online tools at [Adwaty](https://adwaty.site) and one-page websites for local cafés and restaurants.
 - Currently learning: React and Tailwind CSS.
 
@@ -33,6 +33,6 @@
 
 ## Get in Touch
 
-- Website: [ahmedanwar.site](https://ahmedanwar.site)
+- Website: [ahmedanwar.com](https://ahmedanwar.com)
 - LinkedIn: [ahmed-anwar1084](https://www.linkedin.com/in/ahmed-anwar1084)
 - Email: ahmedanwar.uu@gmail.com
