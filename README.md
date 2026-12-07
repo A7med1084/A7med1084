@@ -22,10 +22,10 @@
 | --- | --- | --- |
 | [Layali Café Demo](https://github.com/A7med1084/layali-cafe-demo) | A one-page Arabic website demo for a café — menu, gallery, reviews and WhatsApp ordering | [a7med1084.github.io/layali-cafe-demo](https://a7med1084.github.io/layali-cafe-demo/) |
 | [Cruise Dashboard Demo](https://github.com/A7med1084/cruise-dashboard-demo) | An admin dashboard demo for a Nile cruise booking website — cruises, inquiries and offers (sample data) | [a7med1084.github.io/cruise-dashboard-demo](https://a7med1084.github.io/cruise-dashboard-demo/) |
-| [Rock Paper Scissors](https://github.com/A7med1084/Rock-Paper-Scissors) | A simple and interactive Rock Paper Scissors game built using HTML, CSS, and JavaScript | [rps.ahmedanwar.site](https://rps.ahmedanwar.site) |
-| [Dice Game](https://github.com/A7med1084/dice-game) | A simple dice game built using JavaScript | [dice.ahmedanwar.site](https://dice.ahmedanwar.site) |
-| [Guess My Number](https://github.com/A7med1084/guess-my-number) | Number guessing game using JavaScript | [guess.ahmedanwar.site](https://guess.ahmedanwar.site) |
-| [Super](https://github.com/A7med1084/super) | A fully responsive superhero-themed landing page built with pure HTML & CSS | [super.ahmedanwar.site](https://super.ahmedanwar.site) |
+| [Rock Paper Scissors](https://github.com/A7med1084/Rock-Paper-Scissors) | A simple and interactive Rock Paper Scissors game built using HTML, CSS, and JavaScript | [rps.ahmedanwar.com](https://rps.ahmedanwar.com) |
+| [Dice Game](https://github.com/A7med1084/dice-game) | A simple dice game built using JavaScript | [dice.ahmedanwar.com](https://dice.ahmedanwar.com) |
+| [Guess My Number](https://github.com/A7med1084/guess-my-number) | Number guessing game using JavaScript | [guess.ahmedanwar.com](https://guess.ahmedanwar.com) |
+| [Super](https://github.com/A7med1084/super) | A fully responsive superhero-themed landing page built with pure HTML & CSS | [super.ahmedanwar.com](https://super.ahmedanwar.com) |
 
 ## GitHub Stats
 
