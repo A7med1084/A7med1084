@@ -29,7 +29,7 @@
 
 ## GitHub Stats
 
-![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=A7med1084&v=6)
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=A7med1084&v=7)
 
 ## Get in Touch
 
